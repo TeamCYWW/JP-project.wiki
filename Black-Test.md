@@ -1,9 +1,9 @@
-## Login page test
-### Test with correct username and password
+### Login page test
+Test with correct username and password
 expected output: redirect into the login page
 ### Test with incorrect username and password
 expected output: pop-up alert "Fail"
-
+   
 ## Register page test 
 ### Enter valid string in both username and password
 expected output: pop-up alert "Success"
