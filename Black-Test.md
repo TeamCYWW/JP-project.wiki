@@ -16,5 +16,16 @@ expected output: pop-up alert "Success" and platform start run
 Enter invalid positive number  
 expected output: pop-up alert "Fail"
 
+### show Transaction History
+enter a valid amount in form and click submit  
+expected output: The result of transaction should be shown in the transaction form  
+
+### show Current Market Price
+open index.html
+expected output: will print market price on diagram once open the page
+
+### Test result
+All the test shows the expected result.
+
 
 
